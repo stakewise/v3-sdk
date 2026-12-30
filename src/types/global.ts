@@ -6,7 +6,6 @@ import type Boost from '../services/boost'
 import type Utils from '../services/utils'
 import type OsToken from '../services/osToken'
 import type RewardSplitter from '../services/rewardSplitter'
-import type DistributorRewards from '../services/distributorRewards'
 
 import { Network, configs, baseInputSchema } from '../helpers'
 import { createContracts } from '../contracts'
@@ -32,7 +31,6 @@ import type {
   MintTokenConfigV2Abi,
   SubVaultsRegistryAbi,
   DepositDataRegistryAbi,
-  MerkleDistributorV2Abi,
   MintTokenControllerAbi,
   VestingEscrowFactoryAbi,
   RewardSplitterFactoryAbi,
@@ -64,7 +62,6 @@ declare global {
       type UtilsService = Utils
       type OsTokenService = OsToken
       type RewardSplitterService = RewardSplitter
-      type DistributorRewardsService = DistributorRewards
     }
 
     type CommonParams = {
@@ -131,7 +128,6 @@ declare global {
       type MintTokenConfigV2 = MintTokenConfigV2Abi
       type SubVaultsRegistry = SubVaultsRegistryAbi
       type DepositDataRegistry = DepositDataRegistryAbi
-      type MerkleDistributorV2 = MerkleDistributorV2Abi
       type MintTokenController = MintTokenControllerAbi
       type VestingEscrowFactory = VestingEscrowFactoryAbi
       type RewardSplitterFactory = RewardSplitterFactoryAbi

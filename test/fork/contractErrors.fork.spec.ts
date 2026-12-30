@@ -54,16 +54,6 @@ const sharedCases: ContractErrorCase[] = [
     call: ({ sdk }) => sdk.osToken.claimRedeemerExitQueue.estimateGas({ userAddress, positions: [ emptyPosition ] }),
     expected: { error: 'ExitRequestNotProcessed' },
   },
-  {
-    name: 'W29 distributorRewards claim',
-    call: ({ sdk }) => sdk.distributorRewards.claim.estimateGas({
-      userAddress,
-      cumulativeAmounts: [ '1' ],
-      proof: [ `0x${'00'.repeat(32)}` ],
-      tokens: [ sdk.config.addresses.tokens.mintToken ],
-    }),
-    expected: { error: 'InvalidProof' },
-  },
 ]
 
 const mainnetCases: ContractErrorCase[] = [

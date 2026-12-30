@@ -1,6 +1,3 @@
-export { default as getPeriodicDistributions } from './getPeriodicDistributions'
-export type { GetPeriodicDistributionsInput } from './getPeriodicDistributions'
-
 export { default as getExitQueuePositions } from './getExitQueuePositions'
 export type { GetExitQueuePositionsInput } from './getExitQueuePositions'
 
