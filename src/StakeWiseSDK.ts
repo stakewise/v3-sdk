@@ -1,4 +1,4 @@
-import { Vault, Boost, RewardSplitter, DistributorRewards, OsToken, Utils } from './services'
+import { Vault, Boost, RewardSplitter, OsToken, Utils } from './services'
 import { configs, createProvider } from './helpers'
 import { createContracts } from './contracts'
 
@@ -14,7 +14,6 @@ class StakeWiseSDK {
   readonly boost: StakeWise.Services.BoostService
   readonly osToken: StakeWise.Services.OsTokenService
   readonly rewardSplitter: StakeWise.Services.RewardSplitterService
-  readonly distributorRewards: StakeWise.Services.DistributorRewardsService
 
   constructor(options: StakeWise.Options) {
     const config = configs[options.network]
@@ -58,7 +57,6 @@ class StakeWiseSDK {
     this.boost = new Boost(commonParams)
     this.osToken = new OsToken(commonParams)
     this.rewardSplitter = new RewardSplitter(commonParams)
-    this.distributorRewards = new DistributorRewards(commonParams)
   }
 
   get network() {

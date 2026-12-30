@@ -33,6 +33,3 @@ export type { BlocklistAccountsQueryPayload, BlocklistAccountsQueryVariables } f
 
 export { fetchVaultOsTokenConfigQuery } from './vaultOsTokenConfigQuery.graphql'
 export type { VaultOsTokenConfigQueryPayload, VaultOsTokenConfigQueryVariables } from './vaultOsTokenConfigQuery.graphql'
-
-export { fetchPeriodicDistributionsQuery } from './periodicDistributionsQuery.graphql'
-export type { PeriodicDistributionsQueryPayload, PeriodicDistributionsQueryVariables } from './periodicDistributionsQuery.graphql'

@@ -7,10 +7,8 @@ import OsToken from './osToken'
 import RewardSplitter from './rewardSplitter'
 import VaultTransactions from './vault/transactions'
 import BoostTransactions from './boost/transactions'
-import DistributorRewards from './distributorRewards'
 import OsTokenTransactions from './osToken/transactions'
 import RewardSplitterTransactions from './rewardSplitter/transactions'
-import DistributorRewardsTransactions from './distributorRewards/transactions'
 
 
 // Requests methods must be cancellable according to docs
@@ -25,12 +23,10 @@ const assertCancellable: {
   boost: AssertCancellable<Requests<Boost, keyof BoostTransactions>>
   osToken: AssertCancellable<Requests<OsToken, keyof OsTokenTransactions>>
   rewardSplitter: AssertCancellable<Requests<RewardSplitter, keyof RewardSplitterTransactions>>
-  distributorRewards: AssertCancellable<Requests<DistributorRewards, keyof DistributorRewardsTransactions>>
 } = {
   utils: {} as Requests<Utils, UtilsTxHelpers>,
   vault: {} as Requests<Vault, keyof VaultTransactions>,
   boost: {} as Requests<Boost, keyof BoostTransactions>,
   osToken: {} as Requests<OsToken, keyof OsTokenTransactions>,
   rewardSplitter: {} as Requests<RewardSplitter, keyof RewardSplitterTransactions>,
-  distributorRewards: {} as Requests<DistributorRewards, keyof DistributorRewardsTransactions>,
 }

@@ -1,7 +1,6 @@
 import RewardSplitterFactoryAbi from './RewardSplitterFactoryAbi.json'
 import VestingEscrowFactoryAbi from './VestingEscrowFactoryAbi.json'
 import MintTokenControllerAbi from './MintTokenControllerAbi.json'
-import MerkleDistributorV2Abi from './MerkleDistributorV2Abi.json'
 import DepositDataRegistryAbi from './DepositDataRegistryAbi.json'
 import SubVaultsRegistryAbi from './SubVaultsRegistryAbi.json'
 import MintTokenConfigV1Abi from './MintTokenConfigV1Abi.json'
@@ -28,7 +27,6 @@ export {
   RewardSplitterFactoryAbi,
   VestingEscrowFactoryAbi,
   MintTokenControllerAbi,
-  MerkleDistributorV2Abi,
   DepositDataRegistryAbi,
   SubVaultsRegistryAbi,
   MintTokenConfigV1Abi,

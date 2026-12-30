@@ -52,7 +52,6 @@ const changeTargetPath = (path: string) => path
   .replace('/boost/', '/02-boost/')
   .replace('/osToken/', '/03-osToken/')
   .replace('/rewardSplitter/', '/04-rewardSplitter/')
-  .replace('/distributorRewards/', '/05-distributorRewards/')
   .replace('/utils/', '/06-utils/')
   .replace(/([^/]+)\/\1\.md$/, '$1.md')
 

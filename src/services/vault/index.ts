@@ -19,7 +19,6 @@ import {
   getRewardSplitters, GetRewardSplittersInput,
   getMaxWithdrawAmount, GetMaxWithdrawAmountInput,
   getExitQueuePositions, GetExitQueuePositionsInput,
-  getPeriodicDistributions, GetPeriodicDistributionsInput,
 } from './requests'
 
 import { calculateStakerPosition, calculateAllocatorPosition } from './helpers'
@@ -193,14 +192,6 @@ class Vault extends VaultTransactions {
    */
   public getPositionData(values: StakeWise.ExtractInput<GetPositionDataInput>) {
     return getPositionData({ ...this.params, ...values })
-  }
-
-  /**
-   * Getting the periodic distribution of additional incentives.
-   * @see https://docs.stakewise.io/sdk/api/vault/requests/getperiodicdistributions
-   */
-  public getPeriodicDistributions(values: StakeWise.ExtractInput<GetPeriodicDistributionsInput>) {
-    return getPeriodicDistributions({ ...this.params, ...values })
   }
 
   /**
